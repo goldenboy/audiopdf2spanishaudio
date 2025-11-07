@@ -1,0 +1,7 @@
+{
+  "name": "Traductor Bilingüe IA",
+  "description": "Una aplicación para traducir documentos PDF o audio del inglés al español, con lectura en voz alta de la traducción, impulsada por la IA de Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
